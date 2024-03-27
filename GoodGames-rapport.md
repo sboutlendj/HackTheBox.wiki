@@ -30,7 +30,7 @@ To get the name of the current database:
 #### Enumerating DBs
 *' union select 1,2,3,schema_name from information_schema.schemata-- -* 
 
-[[![[Pasted image 20240323122815.png]]](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323122815.png)](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323122815.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323122815.png)
 >information_schema, name
 
 #### Enumerating table
