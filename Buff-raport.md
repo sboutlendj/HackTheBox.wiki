@@ -37,7 +37,7 @@ To find the flag we use: `dir /r /s user.txt` since folder `C:\Users`
 
 Using [[WinPEAS]] we can detect some suspicious files:
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324082619.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324082619.png)
 
 ### Exploiting CloudMe
 We verify if this service is probably running in windows system
@@ -45,18 +45,18 @@ By searching for CloudMe in google, by default it runs in port 8888, coincidenta
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324082653.png)
 
 The installer version found id 1.11.2, so we can use any of this exploits or we can do it mannually
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324082904.png)
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324083047.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324082904.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324083047.png)
 
 ## BufferOverflow
 [[BufferOverFlow|BufferOverFlow]]
 
 At first we download the version of CloudMe in our machine
 In our windows7 where it's download the file, we verified that port 8888 is open:
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324121611.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324121611.png)
 Reviewing the exploit db script, it sends directly to the port 8888 the payload:
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324121759.png)
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324122630.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324121759.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324122630.png)
 
 As there is not the port available, we can use pivoting to access to it.
 [[Pivoting]]
@@ -100,8 +100,8 @@ In python3, by lunching 5000 A, the software crashes
 `if __name__=='__main__':`
     `makeConnection()`
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324133352.png)
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324133814.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324133352.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324133814.png)
 
 All is fulls of A. EIP doesn't recognize address 41414141 so it crashes.
 
@@ -112,7 +112,7 @@ We can generate offsets by using:
 ```
 
 We modify our payload with this:
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324140027.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324140027.png)
 
 
 After executing the script, we need to find in which string the EIP crashed to determine the offset lenght
@@ -122,10 +122,10 @@ As windows7 uses little ending, then the string should be reversed:
 
 *string*: 30426A31
 `echo -n "30426A31" | xxd -ps -r; echo`
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324142451.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324142451.png)
 
 Locating the string
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324142818.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324142818.png)
 
 #### Getting offset automatically based on EIP
 We set EIP value as parameter:
@@ -165,7 +165,7 @@ We want to verify id the offset is correct, as well as the capacity of manopulat
 `if __name__=='__main__':`
     `makeConnection()`
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324144827.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324144827.png)
 
 To verify if C letters are in the beginning of ESP (Stack Pointer) we can check the stack and the previous address. This is to be sure that we are injecting characters right before EIP
 ![[Pasted image 20240324153820.png]]
@@ -176,7 +176,7 @@ As we don't change directly the EIP directly, we need to set an *offcode*  to ju
 After downloaded, install in *C:\Program Files\Immunity Inc\Immunity Debugger\PyCommands*
 
 Testing:
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324154807.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324154807.png)
 
 Creating a working folder in the desktop:
 ```
@@ -194,7 +194,7 @@ We can edit and only let the necessary information, after that, share this to a 
 ```
 smbserver.py smbFolder $(pwd) -smb2support
 ```
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324155517.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324155517.png)
 
 Copying the file to the clipboard:
 `cat bytearray.txt| xclip -sel clip`
@@ -242,33 +242,33 @@ We dd this to out payload
 ##### Now we can find the bad chars
 Dumping the string
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324160459.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324160459.png)
 We need to analyze which sequence of numbers is not the correct. **In general x\00 is a bad char**. In this case it's been showed in any way but we will remove it. *\x0A* and *\x0D* grant problems too in general.
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324160630.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324160630.png)
 #### Getting opcode
 By using:
 
 `/usr/share/metasploit-framework/tools/exploit/nasm_shell.rb
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324161433.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324161433.png)
 	Its: \xFF\xE4
 
 #### Searching for  a vulnerable service
 by suing !mona modules
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324161930.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324161930.png)
 
 We will use qsqlite.dll
 
 Then look for the JMP ESP opcode in the vulnerable DLL
 `!mona find -s "\xff\xe4" -m qsqlite.dll`
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324162810.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324162810.png)
 
 To verify if this works, we look for the address:
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324163058.png)
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324163118.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324163058.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324163118.png)
 
 We can add a **breakpoint** in Inmunity with *F2*
 
@@ -314,11 +314,11 @@ Testing in our code:
 
 To verify if this is workig, we will run the program and the program will stop in our breakpoint, after that we can try to go to the nest instruction and EIP must be the same as ESP
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324182039.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324182039.png)
 
 We verify that the ESP is the same as EIP and we are entering to the DLL program.
 
-![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324182141.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240324182141.png)
 
 #### Creating our shellcode
 To try at first in our local machine (par default it will encode it as shikitata_ga_nai):
