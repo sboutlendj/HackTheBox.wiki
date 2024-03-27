@@ -2,7 +2,7 @@
 [[Error-based SQL-Injection]]
 Payload: *' or 1=1-- -* 
 *;* is not necessary because of pyhton syntax
-![[Pasted image 20240323105506.png]]
+![](Pasted image 20240323105506.png)
 ![[Pasted image 20240323121529.png]]
 
 As admin, we found a administration console that we will review further as we don't have credentials
