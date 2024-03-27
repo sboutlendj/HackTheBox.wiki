@@ -1,7 +1,7 @@
 ## SQL Injection
 [[Error-based SQL-Injection]]
 Payload: *' or 1=1-- -* 
-*;* is not necessary because of pyhton syntax
+*;* n'est pas nécessaire en raison de la syntaxe de Python
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323105506.png)
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323121529.png)
 
