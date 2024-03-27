@@ -1,11 +1,11 @@
 ## SQL Injection
 [[Error-based SQL-Injection]]
 Payload: *' or 1=1-- -* 
-*;* n'est pas nécessaire en raison de la syntaxe de Python
+*;* is not necessary because of pyhton syntax
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323105506.png)
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323121529.png)
 
-En tant qu'administrateur, nous avons trouvé une console d'administration que nous examinerons plus en détail car nous n'avons pas les identifiants d'accès.
+As admin, we found a administration console that we will review further as we don't have credentials
 
 http://internal-administration.goodgames.htb/
 
