@@ -151,7 +151,7 @@ We are now into the machine host
 
 `cd /`
 `find \-perm -4000 2>/dev/null`
-[![[Pasted image 20240323201932.png]]](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201932.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201932.png)
 
 Nothing interesting
 ### Privilege Escalation
