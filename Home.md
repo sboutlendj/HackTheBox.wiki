@@ -7,3 +7,4 @@ In this wiki, you'll find writeups covering a wide range of hackboxes, including
 ## Machines worked:
 
 [Buff writeup](https://github.com/sboutlendj/HackTheBox/wiki/Buff-raport)
+[GoodGames writeup](https://github.com/sboutlendj/HackTheBox/wiki/GoodGames-rapport)
