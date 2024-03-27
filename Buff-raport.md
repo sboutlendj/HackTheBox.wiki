@@ -250,7 +250,8 @@ We need to analyze which sequence of numbers is not the correct. **In general x\
 By using:
 
 `/usr/share/metasploit-framework/tools/exploit/nasm_shell.rb
-![[Pasted image 20240324161433.png]]
+
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324161433.png)
 	Its: \xFF\xE4
 
 #### Searching for  a vulnerable service
