@@ -146,11 +146,12 @@ Before we infered that the victine is 172.19.0.1 because is the only IP found as
 Trying by SSH since port 22 is open using user *augustus* and the password we already found before *superadministrator*
 
 We are now into the machine host
-[![[Pasted image 20240323201343.png]]](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201343.png)
-[![[Pasted image 20240323201408.png]]](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201408.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201343.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201408.png)
 
 `cd /`
 `find \-perm -4000 2>/dev/null`
+
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201932.png)
 
 Nothing interesting
