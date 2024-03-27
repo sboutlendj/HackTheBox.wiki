@@ -78,11 +78,11 @@ Trying credentials found user: *admin* pass: *superadministrator*
 [[Server Site Template Injection (SSTI)]]
 
 Again, as it's using flask (template), we found a SSTI vulnerability in fullname field
-[![[Pasted image 20240323171727.png]]](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323171727.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323171727.png)
 
 Injecting a RCI payload:
 `{{ self._TemplateReference__context.cycler.__init__.__globals__.os.popen('id').read() }}` executes *id*
-[![[Pasted image 20240323172433.png]]](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323172433.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323172433.png)
 
 Injecting *hostname -I*, we found we are in a container:
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323172544.png)
