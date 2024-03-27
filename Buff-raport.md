@@ -10,6 +10,7 @@ PORT     STATE SERVICE    REASON          VERSION
 |_http-server-header: Apache/2.4.43 (Win64) OpenSSL/1.1.1g PHP/7.4.6
 
 ## Enumeration
+
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323211329.png)
 
 We've got the technology
@@ -38,7 +39,8 @@ Using [[WinPEAS]] we can detect some suspicious files:
 ### Exploiting CloudMe
 We verify if this service is probably running in windows system
 By searching for CloudMe in google, by default it runs in port 8888, coincidentally, port 8888 is open
-![[Pasted image 20240324082653.png]]
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324082653.png)
+
 The installer version found id 1.11.2, so we can use any of this exploits or we can do it mannually
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324082904.png)
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%20240324083047.png)
