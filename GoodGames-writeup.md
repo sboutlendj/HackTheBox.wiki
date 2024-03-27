@@ -3,7 +3,7 @@
 Payload: *' or 1=1-- -* 
 *;* is not necessary because of pyhton syntax
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323105506.png)
-![[Pasted image 20240323121529.png]]
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323121529.png)
 
 As admin, we found a administration console that we will review further as we don't have credentials
 
