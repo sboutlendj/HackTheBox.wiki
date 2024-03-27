@@ -138,7 +138,7 @@ Reviewing open ports in the container:
 To transfer this script, we can do it by encoding in base64
 
 `base64 -w 0 ports.sh | xclip -sel clip` 
-[![[Pasted image 20240323201108.png]]](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201108.png)
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201108.png)
 
 Before we infered that the victine is 172.19.0.1 because is the only IP found as it's the gateway
 [![[Pasted image 20240323201152.png]]](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240323201152.png)
