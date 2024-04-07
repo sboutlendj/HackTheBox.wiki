@@ -10,6 +10,7 @@ From BlackMarket machine, we start the hostDiscovery by using a script *HostDisc
 but it doesn't find anything more than our IP, probably the host is not accepting ICMP,
 
 ![](Pasted image 20240316143639.png)
+
 ![[Pasted image 20240316143639.png]]
 
 We can try a port scanning by using a script *port.sh* which uses bash redirection /dev/tcp
