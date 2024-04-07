@@ -44,7 +44,9 @@ We can use proxychains but is better to use natively *gobuster* proxy feature:
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240317165052.png)
 
 We found a hidden base64 code as a js library
-![[Pasted image 20240318030605.png]]
+
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240318030605.png)
+
 ZmxhZzJ7YVcxbVl
 XUnRhVzVwYzNS
 eVlYUnZjZz09fQ==
@@ -70,7 +72,7 @@ By changing **pass** parameter, by becoming it an array, we get acces:
 [[Blind SQL Injection]]
 We work in a URL parameter *?pagename=* adding " *'* ", and we see an error
 
-![[Pasted image 20240318071355.png]]
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240318071355.png)
 #### Exploiting
  **Trying some payloads**
 By using *home' and '1'='1* we verify that "Welcome to the IMF Administation" is displayed when the statement is **True**
@@ -242,11 +244,11 @@ def makeRequest():
 
 if __name__ == '__main__':
     makeRequest()
-![[Pasted image 20240319184846.png]]
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240319184846.png)
 ### Enumerating pagename column
 We validate that the current database in *admin* by using this payload:
 *home' and (select database())='admin*
-![[Pasted image 20240320180519.png]]
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240320180519.png)
 Message *True*
 ````
 ##### Code:
