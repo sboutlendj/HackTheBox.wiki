@@ -153,7 +153,6 @@ import requests, pdb, signal, time, sys, string
 def def_handler(sig, frame):
     print("\n\n[!] Quitting...\n")
     sys.exit(1)
-````
 
 #Ctrl+C, define what to do after pressing SIGINT
 signal.signal(signal.SIGINT, def_handler)
@@ -189,7 +188,7 @@ def makeRequest():
 
 if __name__ == '__main__':
     makeRequest()
-
+````
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240319182534.png)
 
 #### Column enumeration
@@ -244,13 +243,15 @@ def makeRequest():
 
 if __name__ == '__main__':
     makeRequest()
+````
+
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240319184846.png)
 ### Enumerating pagename column
 We validate that the current database in *admin* by using this payload:
 *home' and (select database())='admin*
 ![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240320180519.png)
 Message *True*
-````
+
 ##### Code:
 **Note:** If response was not true, then we need to specify admin.pages as table:
 ````
