@@ -9,7 +9,7 @@ From BlackMarket machine, we start the hostDiscovery by using a script *HostDisc
 
 but it doesn't find anything more than our IP, probably the host is not accepting ICMP,
 
-![](Pasted image 20240316143639.png)
+![](Pasted image 20240316143639.png)![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240316143639.png)
 
 ![[Pasted image 20240316143639.png]]
 
