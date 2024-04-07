@@ -9,9 +9,7 @@ From BlackMarket machine, we start the hostDiscovery by using a script *HostDisc
 
 but it doesn't find anything more than our IP, probably the host is not accepting ICMP,
 
-![](Pasted image 20240316143639.png)![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240316143639.png)
-
-![[Pasted image 20240316143639.png]]
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240316143639.png)
 
 We can try a port scanning by using a script *port.sh* which uses bash redirection /dev/tcp
 `#!/bin/bash`
@@ -21,7 +19,7 @@ We can try a port scanning by using a script *port.sh* which uses bash redirecti
 	`done`0
 `done; wait`
 Now we found an IP 10.10.2.131 using port 80
-![[Pasted image 20240316185359.png]]
+![](https://github.com/sboutlendj/HackTheBox/blob/main/Pasted%20image%2020240316185359.png)
 
 ## Pivoting
 [[Pivoting]]
